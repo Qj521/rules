@@ -1,0 +1,8 @@
+# Apple 直连（原 Surge [Rule] 本地块，2026-12-07 整理迁入）
+# 建议策略: DIRECT
+
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,apple.com
+DOMAIN,gdmf.apple.com
+DOMAIN-SUFFIX,gc.apple.com
