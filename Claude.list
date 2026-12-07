@@ -3,7 +3,7 @@
 # 注意: 引用位置须在 PROTOCOL,STUN,REJECT 之前，否则语音被误杀
 
 DOMAIN,meta-ai-realtime.facebook.com
-DOMAIN,edge-stun.facebook.com
+DOMAIN-SUFFIX,edge-stun.facebook.com
 DOMAIN,hatch-api.meta.ai
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,muse.ai
