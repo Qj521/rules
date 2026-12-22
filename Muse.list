@@ -1,19 +1,20 @@
 # Muse App Rules（Muse 应用全部请求 · 统一清单）
 # 来源: Surge Qj521.conf 本地 Muse 规则 + 2026-12-05 实测请求列表整理
-# 更新日期: 2026-12-05
+# 更新日期: 2026-12-23（新增 ar.graph.meta.com、ep2.facebook.com，12-23 00:15 监测发现落 Final/US）
 # 路由分工（本文件只列域名，策略由引用处/本地规则指定）:
-#   账号与网页面 → MuseAI（ROLA 东京住宅打头）
-#   App 通道与语音 → MuseJP-SM（日本顺畅）
+#   全部 Muse 家族域名 → MuseAI（MuseHK 香港 / MuseTW 台湾）
 # 注意: DOMAIN-SUFFIX,meta.ai 会罩住 hatch-api.meta.ai，其规则必须排在该后缀规则之前
 
-# ===== App 通道与语音 → MuseJP-SM =====
+# ===== App 通道与语音 =====
 DOMAIN,graph.facebook.com
+DOMAIN,ar.graph.meta.com
+DOMAIN,ep2.facebook.com
 DOMAIN,hatch-api.meta.ai
 DOMAIN,meta-ai-realtime.facebook.com
 DOMAIN,shortwave.facebook.com
 DOMAIN-SUFFIX,metaaivm.com
 
-# ===== 账号与网页面 → MuseAI =====
+# ===== 账号与网页面 =====
 DOMAIN,account.meta.com
 DOMAIN,accounts.meta.com
 DOMAIN,auth.meta.com
@@ -25,4 +26,3 @@ DOMAIN-SUFFIX,museai.com
 # ===== 备注 =====
 # meta-ai-realtime.facebook.com:3478 = Muse 语音通话媒体（TCP 回退通道）
 # 其 STUN/UDP 探测维持 REJECT 现状（edge-stun.facebook.com 同），不列入本清单
-# 2026-12-05 前 realtime 与 shortwave 无专属规则、落 Final → 香港；本清单为统一源头，Surge/OpenClash 接入后生效
